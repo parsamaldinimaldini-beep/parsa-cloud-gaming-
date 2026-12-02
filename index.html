@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PARSA CLOUD GAMING</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Tahoma,Arial;
+background:#080d18;
+color:white;
+}
+header{
+padding:25px 18px;
+background:linear-gradient(135deg,#102d55,#101323);
+}
+.logo{font-size:23px;font-weight:bold;color:#40d9ff}
+header p{color:#b9c9dd;font-size:13px}
+.container{padding:18px}
+h2{font-size:19px}
+.hero{
+padding:25px 18px;
+border-radius:18px;
+background:linear-gradient(135deg,#164e86,#14213d);
+margin-bottom:22px;
+}
+.hero h2{font-size:23px}
+.hero p{color:#d2e6ff;font-size:13px;line-height:2}
+button{
+border:0;
+border-radius:10px;
+padding:13px 20px;
+font-size:15px;
+font-weight:bold;
+cursor:pointer;
+}
+.play{background:#20d6a0;color:#061a19;width:100%}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.game{
+background:#151e30;
+border:1px solid #293950;
+border-radius:14px;
+padding:16px 10px;
+text-align:center;
+}
+.game .emoji{font-size:35px}
+.game h3{font-size:14px}
+.game p{font-size:11px;color:#aab8ca}
+.status{
+background:#142c26;
+color:#61e5b3;
+padding:12px;
+border-radius:10px;
+font-size:13px;
+margin-top:20px;
+}
+footer{
+text-align:center;
+padding:25px;
+color:#8593a9;
+font-size:11px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">PARSA CLOUD GAMING</div>
+<p>نسل جدید بازی ابری</p>
+</header>
+
+<div class="container">
+
+<div class="hero">
+<h2>به دنیای گیمینگ خوش آمدی!</h2>
+<p>
+بازی‌های مورد علاقه‌ات را در دنیای کلاد گیمینگ تجربه کن.
+برای شروع، بازی مورد نظرت را انتخاب کن.
+</p>
+<button class="play" onclick="connect()">اتصال به سرور</button>
+</div>
+
+<h2>🎮 کتابخانه بازی‌ها</h2>
+
+<div class="games">
+<div class="game">
+<div class="emoji">🚗</div>
+<h3>GTA V</h3>
+<p>Open World</p>
+<button onclick="selectGame('GTA V')">انتخاب بازی</button>
+</div>
+
+<div class="game">
+<div class="emoji">⚽</div>
+<h3>EA SPORTS FC</h3>
+<p>Football</p>
+<button onclick="selectGame('EA SPORTS FC')">انتخاب بازی</button>
+</div>
+
+<div class="game">
+<div class="emoji">🏎️</div>
+<h3>Forza Horizon</h3>
+<p>Racing</p>
+<button onclick="selectGame('Forza Horizon')">انتخاب بازی</button>
+</div>
+
+<div class="game">
+<div class="emoji">🎯</div>
+<h3>Call of Duty</h3>
+<p>Action</p>
+<button onclick="selectGame('Call of Duty')">انتخاب بازی</button>
+</div>
+</div>
+
+<div class="status" id="status">
+● وضعیت: رابط برنامه آماده است؛ سرور هنوز متصل نشده است.
+</div>
+
+</div>
+
+<footer>
+PARSA CLOUD GAMING © 2026
+<br><br>
+Created by PARSA
+</footer>
+
+<script>
+let selectedGame = "";
+
+function selectGame(game){
+selectedGame = game;
+document.getElementById("status").innerText =
+"بازی انتخاب شده: " + game +
+" | برای اجرا باید سرور ابری متصل شود.";
+}
+
+function connect(){
+if(!selectedGame){
+alert("ابتدا یک بازی انتخاب کن.");
+return;
+}
+alert("برای اجرای " + selectedGame +
+" ابتدا باید سرور واقعی کلاد گیمینگ راه‌اندازی و تنظیم شود.");
+}
+</script>
+
+</body>
+</html>
